@@ -45,7 +45,6 @@ I build **self-hosted infrastructure for LLM agents** and the developer tools ar
 
 | Project | What it is | Stack |
 |---------|------------|-------|
-| [portrait-booth](https://github.com/coachpo/portrait-booth) | Portrait and passport / visa photo app: camera capture with face-angle guidance, template cropping, local export | React · FastAPI |
 | [last-whisper](https://github.com/coachpo/last-whisper) | Dictation training: multi-provider TTS, WER-based scoring, offline-friendly PWA | FastAPI · React |
 | [swiperflix](https://github.com/coachpo/swiperflix) | Swipe-style video player with playlists synced from OpenList | FastAPI · React |
 | [galaxy-pair-cuda](https://github.com/coachpo/galaxy-pair-cuda) | CUDA kernels for two-point galaxy angular correlation | CUDA |

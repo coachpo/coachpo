@@ -45,7 +45,6 @@
 
 | 项目 | 简介 | 技术栈 |
 |------|------|--------|
-| [portrait-booth](https://github.com/coachpo/portrait-booth) | 人像与护照、签证证件照应用：带面部角度引导的拍摄、模板裁剪、本地导出 | React · FastAPI |
 | [last-whisper](https://github.com/coachpo/last-whisper) | 听写训练：多供应商 TTS、基于 WER 的评分、支持离线的 PWA | FastAPI · React |
 | [swiperflix](https://github.com/coachpo/swiperflix) | 滑动式视频播放器，播放列表从 OpenList 同步 | FastAPI · React |
 | [galaxy-pair-cuda](https://github.com/coachpo/galaxy-pair-cuda) | 星系两点角相关函数的 CUDA 核函数实现 | CUDA |
